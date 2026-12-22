@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "swarm",
+  "version": "1.0.2",
+  "description": "用 /swarm 让 WorkBuddy 把能同时做的事分给几个子代理，谁先交活，就先接着做下一步。",
+  "author": {
+    "name": "skywa1keri7"
+  },
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "Swarm 子代理",
+          "en": "Swarm"
+        },
+        "description": {
+          "zh": "用 /swarm 让 WorkBuddy 把能同时做的事分给几个子代理，谁先交活，就先接着做下一步。",
+          "en": "Launch WorkBuddy subagents on request and verify their results."
+        }
+      }
+    }
+  }
+}
