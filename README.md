@@ -1,5 +1,7 @@
 # WorkBuddy Swarm
 
+[![MIT + NO CLAUDE](https://img.shields.io/badge/MIT-%2B%20NO%20CLAUDE-e11d2e?style=for-the-badge&labelColor=20242b)](LICENSE)
+
 > /swarm 帮我查一下这次改动。一个人看接口兼容性，一个人找漏掉的测试。谁先发现问题，就先验证那个问题。最后把能复现的发给我，先别改代码。
 
 我用 WorkBuddy 时碰到过一个挺好笑的情况。开头一口气叫了 10 个子代理，第一轮查完，后面两百多次工具调用又全是主代理自己在干。
