@@ -30,4 +30,10 @@
 
 ## 致谢
 
-分工方法改编自 [Superpowers](https://github.com/obra/superpowers) 的 dispatching-parallel-agents，也参考了 [Antigravity Swarm](https://antigravity.google/docs/swarm/) 的协作方式。按 [MIT](LICENSE) 许可发布。
+分工方法改编自 [Superpowers](https://github.com/obra/superpowers) 的 dispatching-parallel-agents，也参考了 [Antigravity Swarm](https://antigravity.google/docs/swarm/) 的协作方式。
+
+## 许可
+
+本项目的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，沿用 [The Shop 发布的 1.0 版文本](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)。这是带有额外限制的源码可用许可，与标准 MIT 不同。第 2 条排除了 Anthropic 等指定主体，独立用户仍可为自己的非 Anthropic 用途选择工具。具体范围以许可原文为准。
+
+改编自 Superpowers 的上游内容仍遵循 [Jesse Vincent 的 MIT 许可](LICENSE-Superpowers)。此前按 MIT 发布的[历史版本](https://github.com/skywa1keri7/workbuddy-swarm/tree/7093455f5d9aad7ddfd1bb7f7f35354da6194547)保留原有授权。
